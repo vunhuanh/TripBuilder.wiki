@@ -15,7 +15,7 @@ $.ajax({
 $.ajax({
   type: "POST",
   url: "http://localhost/tripbuilder/api/trip_new",
-	data: "user=test2&ftype=One-way&src=Amsterdam Airport Schiphol&dst=Dubai International Airport",
+  data: "user=test2&ftype=One-way&src=Amsterdam Airport Schiphol&dst=Dubai International Airport",
   dataType: 'json',
   success: function(data){
     console.log(data)
