@@ -37,7 +37,7 @@ Removes flight from the Trip object as well as the database
 
 ## Delete a trip and all the flights associated with it
 Removes the trip and its flights from the database
-* **URL** : /api/trip_delete
+* **URL** : /api/trip_delete/{tripID}
 * **Method** : `DELETE`
 * **Parameters** : `tripID`
 
