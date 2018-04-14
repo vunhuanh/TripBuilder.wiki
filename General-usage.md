@@ -1,6 +1,6 @@
 ## Get list of users
 Returns json data containing a sorted list of all users in the database
-* **URL** : /api/getusers/
+* **URL** : /api/getusers
 * **Method** : `GET`
 * **Parameters** : None
 
