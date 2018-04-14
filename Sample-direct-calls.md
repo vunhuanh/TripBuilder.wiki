@@ -11,6 +11,7 @@ $.ajax({
 ```
 
 ## Make a new trip
+```
 $.ajax({
   type: "POST",
   url: "http://localhost/tripbuilder/api/trip_new",
@@ -20,3 +21,4 @@ $.ajax({
     console.log(data)
   }
 });
+```
